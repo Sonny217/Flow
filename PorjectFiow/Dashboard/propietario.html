@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Propietario</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <nav class="navbar navbar-dark bg-dark px-3">
+    <span class="navbar-brand">Panel del Propietario</span>
+    <button class="btn btn-outline-light btn-sm" id="logoutBtn">Salir</button>
+  </nav>
+
+  <main class="container py-4">
+    <h4 class="mb-3">Mis Negocios</h4>
+    <hr class="my-4">
+
+    <h4>Clientes del Negocio</h4>
+
+    <select id="businessSelect" class="form-select mb-3"></select>
+
+    <ul id="clientList" class="list-group mb-3"></ul>
+
+
+    <!-- Lista de negocios -->
+    <div id="businessList" class="row g-3 mb-4"></div>
+
+    <!-- Crear negocio -->
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title">Crear nuevo negocio</h5>
+
+        <form id="businessForm" class="row g-3">
+          <div class="col-md-8">
+            <input type="text" class="form-control" placeholder="Nombre del negocio" required>
+          </div>
+          <div class="col-md-4">
+            <button class="btn btn-success w-100">Crear</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <hr class="my-4">
+    <h4>Pagos pendientes</h4>
+    <ul id="paymentList" class="list-group"></ul>
+    <p class="mt-2">
+      <strong>QR del negocio:</strong>
+      <span class="qr-code" id="qr-{{ID}}">[Código: {{CODE}}]</span>
+    </p>
+    
+
+  </main>
+
+  <script type="module" src="../assets/js/propietario/propietario.js"></script>
+</body>
+
+</html>
